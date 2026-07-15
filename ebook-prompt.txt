@@ -1,0 +1,48 @@
+Prompt 1
+I want to you to create a book for me to publish. I want it to be about understanding nature, natural and heavenly bodies. Kids are the intended audience so it needs to be very beautiful images loaded, interactive and short. The cover page needs to be as attractive as possible that Parents want to get it for their kids at their first glance. The book should not be more than 30 pages with lots of images and simple clear explanations about various natural and heavenly bodies that make up the universe. Use chain of thought to create a plan to create this book. The name is Peter Ndukwe as author
+
+Prompt 2
+yh let's build the manuscrip
+
+Prompt 3
+yes let's create the visual identity guide
+
+Prompt 4
+yes educational text should be laid over artwork. Let's go ahead to front cover but if you're ready for creation why not create it at once?
+
+prompt 5
+Ok next - to build the prompt fot the bakcground image of the text
+generate- to generate the image (Did this for every page generation as it was image generation intensive)
+
+prompt 6
+ALL THE IMAGES ARE IN THE ZIP FILE (attached all generated images in a zip file)
+
+prompt 7
+some of the pictures are mixed up and the cover page doesn't need anynew text added unto it (encountered some hallucinations)
+
+prompt 8
+what about the version for kdp
+
+prompt 9
+it needs to be less than 15mb though
+
+prompt 10
+ok the wrap cover next
+
+prompt 11
+yh just add an about the book page and contact page for author email peterndukwe.2019@gmail.com
+
+prompt 12
+the last page has the previous explored page layered together
+
+prompt 13
+ok the cover now
+
+prompt 14
+provide me the cover page as a jpg image
+
+prompt 15
+can i get the interior in kindle package format
+
+prompt 16
+
